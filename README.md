@@ -4,7 +4,7 @@
 
 This project focuses on Natural Language Processing (NLP) and Sentiment Analysis using product reviews.
 
-The goal is to process customer reviews and classify them as **Positive or Negative**.
+The goal is to process customer reviews and classify them as Positive or Negative.
 
 ##  Objectives
 
@@ -65,7 +65,7 @@ Positive or Negative Prediction
 
 The dataset contains repeated review texts and limited language diversity. Therefore, model evaluation results should be interpreted carefully.
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Use a larger and more diverse dataset
 - Include Neutral sentiment as a third class
